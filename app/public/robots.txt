@@ -1,0 +1,48 @@
+# app.sazonalchef.com — área logada do Sazonal Chef.
+# O conteúdo público e indexável (home, guias, sitemap, llms.txt) fica em
+# https://www.sazonalchef.com. Aqui só as telas de entrada fazem sentido em busca;
+# o resto é conteúdo de assinante ou fluxo de conta.
+
+User-agent: *
+Allow: /$
+Allow: /login
+Allow: /register
+Allow: /es/login
+Allow: /es/register
+Allow: /manifest.json
+Allow: /sw.js
+Allow: /icons/
+Disallow: /inicio
+Disallow: /menu
+Disallow: /categorias
+Disallow: /colecao/
+Disallow: /dieta
+Disallow: /receita/
+Disallow: /salvos
+Disallow: /shopping
+Disallow: /perfil
+Disallow: /preferences
+Disallow: /notifications
+Disallow: /assinatura
+Disallow: /obrigado
+Disallow: /finalizar-cadastro
+Disallow: /forgot-password
+Disallow: /update-password
+Disallow: /help
+Disallow: /es/inicio
+Disallow: /es/menu
+Disallow: /es/categorias
+Disallow: /es/colecao/
+Disallow: /es/dieta
+Disallow: /es/receita/
+Disallow: /es/salvos
+Disallow: /es/shopping
+Disallow: /es/perfil
+Disallow: /es/preferences
+Disallow: /es/notifications
+Disallow: /es/assinatura
+Disallow: /es/gracias
+Disallow: /es/finalizar-cadastro
+Disallow: /es/forgot-password
+Disallow: /es/update-password
+Disallow: /es/help

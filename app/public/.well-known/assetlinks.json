@@ -1,0 +1,12 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.sazonalchef.app",
+        "sha256_cert_fingerprints": [
+          "FF:A4:74:CB:CA:0C:F1:E8:20:70:B0:31:17:1E:69:EA:69:9E:94:E7:24:B3:5F:F4:33:40:C4:F3:B8:45:E2:29",
+          "B0:9C:F3:F2:92:B8:CE:A1:F2:7E:7F:A7:03:C2:9E:56:C1:C7:5D:51:55:14:01:92:6C:AC:9A:5F:5A:8D:DE:90",
+          "C0:78:C6:08:9D:E7:17:06:8C:7C:E3:95:74:5C:1D:55:02:FD:5A:71:AC:5F:C6:E0:D5:66:40:46:3C:B0:A2:EF"
+        ]
+      }
+    }]

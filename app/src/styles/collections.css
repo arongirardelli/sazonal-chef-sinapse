@@ -1,0 +1,522 @@
+/* ------------------------------------------------------------------
+   Coleções de parceiras (ex.: Maria Camila): selo, vídeo do preparo,
+   página da coleção e destaque na Home. Só tokens --sc-* de index.css,
+   então o modo escuro vem de graça.
+   ------------------------------------------------------------------ */
+
+.sc-collection-avatar {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--sc-terracotta), var(--sc-amber));
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+
+.sc-collection-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 5px 12px 5px 5px;
+  border: 1px solid color-mix(in srgb, var(--sc-terracotta) 30%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--sc-terracotta) 9%, transparent);
+  color: var(--sc-text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+.sc-collection-badge strong { color: var(--sc-terracotta); font-weight: 800; }
+.sc-collection-badge:hover {
+  background: color-mix(in srgb, var(--sc-terracotta) 16%, transparent);
+  transform: translateY(-1px);
+}
+
+.recipe-card-collection {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: calc(100% - 24px);
+  padding: 3px 10px 3px 3px;
+  border: 1px solid rgba(255, 255, 255, .3);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, .92);
+  color: #5E2F14;
+  font-size: 11.5px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .14);
+  backdrop-filter: blur(10px);
+}
+.recipe-card-collection .sc-collection-avatar { width: 20px; height: 20px; font-size: 9px; }
+
+/* Modo de preparo com o vídeo ao lado — no celular empilha, vídeo primeiro */
+.sc-steps-with-video {
+  display: grid;
+  gap: 18px;
+  align-items: start;
+}
+@media (min-width: 720px) {
+  .sc-steps-with-video { grid-template-columns: minmax(0, 1fr) 250px; }
+  .sc-steps-with-video > .sc-recipe-video { order: 2; position: sticky; top: 12px; }
+}
+
+.sc-recipe-video {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--sc-border);
+  border-radius: var(--sc-radius-md);
+  background: color-mix(in srgb, var(--sc-cream) 55%, var(--sc-surface));
+}
+.sc-recipe-video figcaption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: var(--sc-terracotta);
+}
+.sc-recipe-video figcaption span { display: flex; flex-direction: column; line-height: 1.2; }
+.sc-recipe-video figcaption strong { color: var(--sc-text); font-size: 14px; }
+.sc-recipe-video figcaption small { color: var(--sc-muted); font-size: 12px; }
+.sc-recipe-video video {
+  display: block;
+  width: 100%;
+  max-height: 440px;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border-radius: var(--sc-radius-sm);
+  background: #111;
+}
+@media (max-width: 719px) {
+  .sc-recipe-video video { max-width: 280px; margin-inline: auto; }
+}
+.sc-recipe-video a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  color: var(--sc-muted);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.sc-recipe-video a:hover { color: var(--sc-terracotta); }
+
+/* Página da coleção */
+.sc-collection-page {
+  min-height: 100vh;
+  padding: 18px 0 110px;
+  background: var(--sc-bg);
+  color: var(--sc-text);
+}
+.sc-collection-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+  padding: 6px 2px;
+  border: none;
+  background: none;
+  color: var(--sc-muted);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sc-collection-hero {
+  --sc-collection-accent: var(--sc-terracotta);
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) auto;
+  align-items: center;
+  min-height: 292px;
+  overflow: hidden;
+  border-radius: var(--sc-radius-lg);
+  background:
+    radial-gradient(circle at 8% 0%, color-mix(in srgb, var(--sc-collection-accent) 36%, transparent), transparent 18rem),
+    linear-gradient(120deg, #123623, #205538 70%, #2E6542);
+  color: #FFFDF8;
+  box-shadow: var(--sc-shadow-md);
+  isolation: isolate;
+}
+.sc-collection-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  background: var(--sc-collection-accent);
+  z-index: 2;
+}
+.sc-collection-hero-copy {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+  padding: clamp(28px, 5vw, 48px);
+}
+.sc-collection-hero-visual {
+  position: relative;
+  align-self: stretch;
+  width: clamp(270px, 32vw, 410px);
+  min-height: 292px;
+  overflow: hidden;
+}
+.sc-collection-hero-visual::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #205538 0%, transparent 34%), linear-gradient(0deg, rgba(11, 37, 24, .5), transparent 46%);
+  pointer-events: none;
+}
+.sc-collection-hero-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 292px;
+  object-fit: cover;
+  object-position: center 24%;
+}
+.sc-collection-hero-caption {
+  position: absolute;
+  right: 18px;
+  bottom: 16px;
+  z-index: 1;
+  max-width: 210px;
+  color: rgba(255, 255, 255, .9);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: .04em;
+  text-align: right;
+  text-transform: uppercase;
+}
+.sc-collection-hero-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: clamp(76px, 14vw, 116px);
+  height: clamp(76px, 14vw, 116px);
+  border: 3px solid rgba(255, 255, 255, .85);
+  border-radius: 50%;
+  background: linear-gradient(135deg, #A8582B, #E7A45B);
+  color: #fff;
+  font-size: clamp(26px, 5vw, 38px);
+  font-weight: 800;
+  object-fit: cover;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .25);
+  margin: clamp(28px, 5vw, 48px);
+}
+.sc-collection-kicker {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: #F4C27C;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.sc-collection-hero h1 {
+  margin: 0;
+  max-width: 12ch;
+  font-size: clamp(38px, 6vw, 58px);
+  line-height: .98;
+  color: #FFFDF8;
+}
+.sc-collection-headline { margin: 9px 0 0; color: #F4C27C; font-size: 16px; font-weight: 800; }
+.sc-collection-bio { margin: 12px 0 0; max-width: 53ch; color: rgba(255, 253, 248, .84); font-size: 16px; line-height: 1.6; }
+.sc-collection-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.sc-collection-stats > * {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .1);
+  color: #FFFDF8;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.sc-collection-stats a:hover { background: rgba(255, 255, 255, .2); }
+
+.sc-collection-content-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 32px;
+}
+.sc-collection-content-head span {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--sc-terracotta);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+.sc-collection-content-head h2 {
+  margin: 0;
+  color: var(--sc-forest);
+  font-size: clamp(25px, 4vw, 34px);
+  line-height: 1.08;
+}
+.sc-collection-content-head p {
+  flex-shrink: 0;
+  margin: 0 0 3px;
+  color: var(--sc-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sc-collection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+.sc-collection-loading,
+.sc-collection-disclosure {
+  color: var(--sc-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.sc-collection-disclosure {
+  margin: 28px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--sc-border);
+}
+.sc-collection-empty {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding-top: 25vh;
+  color: var(--sc-muted);
+  text-align: center;
+}
+.sc-collection-empty button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 999px;
+  background: var(--sc-green);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Destaque na Home */
+.sc-collection-highlight { margin-top: 14px; display: grid; gap: 12px; }
+.sc-collection-highlight-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 18px 18px 18px 22px;
+  border: 1px solid var(--sc-border);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--sc-amber) 22%, transparent), transparent 14rem),
+    var(--sc-surface);
+  color: var(--sc-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: var(--sc-shadow-sm);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.sc-collection-highlight-card:hover { transform: translateY(-2px); box-shadow: var(--sc-shadow-md); }
+.sc-collection-highlight-copy { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.sc-collection-highlight-copy .sc-collection-kicker { color: var(--sc-terracotta); margin-bottom: 2px; }
+.sc-collection-highlight-copy strong { font-size: clamp(22px, 4vw, 28px); line-height: 1.05; color: var(--sc-forest); }
+.sc-collection-highlight-headline { color: var(--sc-muted); font-size: 13px; font-weight: 700; }
+.sc-collection-highlight-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+  color: var(--sc-text);
+  font-size: 13px;
+  font-weight: 700;
+}
+.sc-collection-highlight-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-top: 8px;
+  color: var(--sc-terracotta);
+  font-size: 14px;
+  font-weight: 800;
+}
+.sc-collection-highlight-thumbs { display: flex; flex-shrink: 0; padding-right: 6px; }
+.sc-collection-highlight-thumbs img {
+  width: 88px;
+  height: 112px;
+  margin-left: -22px;
+  border: 3px solid var(--sc-surface);
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .14);
+}
+.sc-collection-highlight-thumbs img:nth-child(1) { transform: rotate(-6deg); }
+.sc-collection-highlight-thumbs img:nth-child(2) { transform: translateY(-6px) scale(1.06); z-index: 1; }
+.sc-collection-highlight-thumbs img:nth-child(3) { transform: rotate(6deg); }
+
+@media (max-width: 760px) {
+  .sc-collection-hero { grid-template-columns: 1fr; }
+  /*
+   * Foto em retrato: quadro quadrado (e não uma faixa baixa) para caber do
+   * rosto até a mão com o chocolate. O degradê só escurece a borda de baixo,
+   * o suficiente para a legenda e para emendar na cor do texto abaixo.
+   */
+  .sc-collection-hero-visual {
+    grid-row: 1;
+    width: 100%;
+    min-height: 0;
+    aspect-ratio: 1 / 1;
+    max-height: 460px;
+  }
+  .sc-collection-hero-visual::after {
+    background: linear-gradient(0deg, #17452E 0%, rgba(23, 69, 46, .5) 12%, transparent 30%);
+  }
+  .sc-collection-hero-visual img {
+    height: 100%;
+    min-height: 0;
+    object-position: center 21%;
+  }
+  .sc-collection-hero-caption { right: 15px; bottom: 13px; max-width: 190px; }
+  .sc-collection-hero-copy { grid-row: 2; padding: 25px 22px 28px; }
+  .sc-collection-hero-avatar { margin: 24px; }
+  .sc-collection-hero h1 { font-size: clamp(36px, 12vw, 48px); }
+  .sc-collection-bio { font-size: 14px; }
+  .sc-collection-content-head { align-items: start; margin-top: 27px; }
+  .sc-collection-content-head p { display: none; }
+}
+
+.sc-collection-highlight-meta > span { white-space: nowrap; }
+.sc-collection-highlight-video { display: inline-flex; align-items: center; gap: 5px; }
+
+/*
+ * Celular: as miniaturas sobem para cima do texto (em leque, à esquerda) e o
+ * texto ocupa a largura toda do card. Cada informação fica na sua linha, sem
+ * o "·", para nada quebrar no meio.
+ */
+@media (max-width: 520px) {
+  .sc-collection-highlight { padding-inline: 16px; }
+  .sc-collection-highlight-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 20px 20px 18px;
+  }
+  .sc-collection-highlight-thumbs { order: -1; align-self: flex-start; padding: 6px 0 0 6px; }
+  .sc-collection-highlight-thumbs img { width: 76px; height: 96px; margin-left: -16px; }
+  .sc-collection-highlight-thumbs img:first-child { margin-left: 0; }
+  .sc-collection-highlight-meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .sc-collection-highlight-sep { display: none; }
+}
+
+/* ---------- Performance ---------- */
+
+/* Faixa de progresso enquanto o chunk de uma página chega (Suspense). */
+.sc-route-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  z-index: 9999;
+  background: linear-gradient(90deg, transparent, #CD853F, transparent);
+  background-size: 50% 100%;
+  background-repeat: no-repeat;
+  animation: sc-route-progress 1s ease-in-out infinite;
+}
+@keyframes sc-route-progress {
+  from { background-position: -50% 0; }
+  to { background-position: 150% 0; }
+}
+
+
+/* Selo de vídeo: só nas receitas que têm o vídeo do preparo. */
+.recipe-card-video {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px 4px 8px;
+  border: 1px solid rgba(255, 255, 255, .3);
+  border-radius: 999px;
+  background: rgba(20, 50, 34, .82);
+  color: #FFE0A5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .03em;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .15);
+}
+.recipe-card-media:has(.recipe-card-video) .recipe-card-collection { max-width: calc(100% - 100px); }
+
+/* Legenda do selo, acima da grade da coleção */
+.sc-collection-video-note {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 2px 0 18px;
+  color: var(--sc-muted);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.sc-collection-video-note .recipe-card-video { position: static; box-shadow: none; }
+
+/* Esqueletos: só aparecem no primeiro acesso, sem nada guardado no aparelho. */
+.sc-skel {
+  display: block;
+  border-radius: 8px;
+  background: linear-gradient(90deg, rgba(0, 0, 0, .06) 25%, rgba(0, 0, 0, .1) 50%, rgba(0, 0, 0, .06) 75%);
+  background-size: 200% 100%;
+  animation: sc-skel 1.3s ease-in-out infinite;
+}
+.sc-skel.is-dark {
+  background: linear-gradient(90deg, rgba(255, 255, 255, .1) 25%, rgba(255, 255, 255, .18) 50%, rgba(255, 255, 255, .1) 75%);
+  background-size: 200% 100%;
+}
+@keyframes sc-skel { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+.sc-collection-hero-skeleton { display: grid; gap: 12px; }
+.sc-collection-hero-skeleton ~ * { display: none; }
+.sc-card-skeleton {
+  display: grid;
+  gap: 12px;
+  padding-bottom: 18px;
+  overflow: hidden;
+  border: 1px solid var(--sc-border);
+  border-radius: 22px;
+  background: var(--sc-surface);
+}
+.sc-card-skeleton-media { height: 194px; border-radius: 0; }
+.sc-card-skeleton-line { height: 16px; margin: 0 18px; }
+.sc-card-skeleton-line.is-short { width: 45%; }
+
+/*
+ * Filtros da coleção: usam o painel e os chips da página de Categorias
+ * (.sc-filter-panel, .sc-filter-title, .sc-filter-label, .sc-chip). Aqui só o
+ * espaçamento entre os grupos e a linha de chips que quebra linha.
+ */
+.sc-collection-filter-panel { margin: 18px 0 16px; }
+.sc-collection-filter-block + .sc-collection-filter-block { margin-top: 24px; }
+.sc-chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.sc-chip-row .sc-chip { font-size: 14px; cursor: pointer; font-family: inherit; }

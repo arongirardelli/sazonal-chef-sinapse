@@ -1,0 +1,45 @@
+/* Tokens de design do Sazonal Chef, extraídos de app/src/index.css */
+.sazonal-app {
+  --sc-bg: #F6F1E7;
+  --sc-surface: #FFFDF8;
+  --sc-surface-strong: #FFFFFF;
+  --sc-forest: #173D2A;
+  --sc-green: #265C3C;
+  --sc-green-soft: #E4EEE5;
+  --sc-terracotta: #A8582B;
+  --sc-amber: #E7A45B;
+  --sc-cream: #F1E3CC;
+  --sc-text: #1E2B22;
+  --sc-muted: #667267;
+  --sc-border: #E5DDCF;
+  --sc-shadow-sm: 0 6px 20px rgba(36, 48, 39, 0.07);
+  --sc-shadow-md: 0 18px 44px rgba(28, 44, 33, 0.11);
+  --sc-shadow-lg: 0 28px 70px rgba(19, 45, 30, 0.16);
+  --sc-radius-sm: 14px;
+  --sc-radius-md: 20px;
+  --sc-radius-lg: 28px;
+  min-height: 100vh;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 6% 3%, rgba(231, 164, 91, 0.12), transparent 24rem),
+    radial-gradient(circle at 96% 18%, rgba(38, 92, 60, 0.09), transparent 30rem),
+    var(--sc-bg);
+}
+
+.sazonal-app[data-theme='dark'] {
+  --sc-bg: #101713;
+  --sc-surface: #19231D;
+  --sc-surface-strong: #202D25;
+  --sc-forest: #E8F3E9;
+  --sc-green: #7FB889;
+  --sc-green-soft: #263A2E;
+  --sc-terracotta: #E0A06B;
+  --sc-amber: #F0B874;
+  --sc-cream: #2B382F;
+  --sc-text: #F7F2E8;
+  --sc-muted: #B9C4BA;
+  --sc-border: #314137;
+  --sc-shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.2);
+  --sc-shadow-md: 0 20px 50px rgba(0, 0, 0, 0.3);
+  --sc-shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.38);
+}

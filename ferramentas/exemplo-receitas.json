@@ -1,0 +1,185 @@
+[
+  {
+    "title": "Cará Cozido com Azeite e Alho",
+    "description": "O jeito mais direto de comer cará: cozido até ficar macio e finalizado com alho dourado no azeite. Textura sedosa, quase amanteigada, sem levar manteiga.",
+    "category": "almoço",
+    "time": 30,
+    "difficulty": "Fácil",
+    "diet": "Vegano",
+    "servings": 4,
+    "rating": 4.5,
+    "tags": [
+      "cará",
+      "raiz",
+      "simples",
+      "vegano",
+      "acompanhamento"
+    ],
+    "instructions": [
+      "Descasque o cará sob água corrente e corte em rodelas grossas de 3cm.",
+      "Cozinhe em água com sal por 20 minutos, até o garfo entrar sem resistência.",
+      "Escorra e reserve.",
+      "Em uma frigideira, doure o alho fatiado no azeite em fogo baixo por 2 minutos, sem deixar queimar.",
+      "Despeje o alho e o azeite sobre o cará, salpique cheiro-verde e sirva quente."
+    ],
+    "tips": [
+      "Descasque sob Água: Descascar cará sob água corrente evita a coceira que a casca provoca em algumas pessoas.",
+      "Alho sem Amargar: Alho queimado amarga o prato inteiro. Fogo baixo e olho nele."
+    ],
+    "structured_ingredients": [
+      {
+        "name": "Cará",
+        "unit": "g",
+        "display": "800g de Cará em rodelas grossas",
+        "category": "Hortifruti",
+        "quantity": 800
+      },
+      {
+        "name": "Alho",
+        "unit": "dentes",
+        "display": "4 dentes de Alho fatiados",
+        "category": "Hortifruti",
+        "quantity": 4
+      },
+      {
+        "name": "Azeite de oliva",
+        "unit": "colher de sopa",
+        "display": "2 colheres de sopa de Azeite de oliva",
+        "category": "Mercearia",
+        "quantity": 2
+      },
+      {
+        "name": "Cheiro-verde",
+        "unit": "a gosto",
+        "display": "Cheiro-verde picado a gosto",
+        "category": "Hortifruti",
+        "quantity": 1
+      },
+      {
+        "name": "Sal",
+        "unit": "a gosto",
+        "display": "Sal a gosto",
+        "category": "Mercearia",
+        "quantity": 1
+      }
+    ],
+    "_pexels": "7298034"
+  },
+  {
+    "title": "Purê de Cará",
+    "description": "Purê aveludado feito com cará no lugar da batata. Fica naturalmente mais cremoso e segura bem qualquer carne de molho por cima.",
+    "category": "almoço",
+    "time": 35,
+    "difficulty": "Fácil",
+    "diet": "Vegetariano",
+    "servings": 4,
+    "rating": 4.6,
+    "tags": [
+      "cará",
+      "purê",
+      "cremoso",
+      "acompanhamento"
+    ],
+    "instructions": [
+      "Descasque o cará sob água corrente e corte em cubos.",
+      "Cozinhe em água com sal por 20 minutos, até desmanchar no garfo.",
+      "Escorra bem e amasse ainda quente com um espremedor.",
+      "Volte à panela em fogo baixo, junte o leite aos poucos e mexa por 5 minutos até ficar liso.",
+      "Acerte o sal, finalize com noz-moscada e sirva imediatamente."
+    ],
+    "tips": [
+      "Purê Ainda Quente: Amassar quente é o que deixa o purê liso. Frio, ele empelota e não tem volta.",
+      "Ajuste do Líquido: Cará absorve menos líquido que batata."
+    ],
+    "structured_ingredients": [
+      {
+        "name": "Cará",
+        "unit": "g",
+        "display": "800g de Cará em cubos",
+        "category": "Hortifruti",
+        "quantity": 800
+      },
+      {
+        "name": "Leite",
+        "unit": "ml",
+        "display": "150ml de Leite",
+        "category": "Laticínios",
+        "quantity": 150
+      },
+      {
+        "name": "Sal",
+        "unit": "a gosto",
+        "display": "Sal e noz-moscada a gosto",
+        "category": "Mercearia",
+        "quantity": 1
+      }
+    ],
+    "_pexels": "30635680"
+  },
+  {
+    "title": "Cará Gratinado com Queijo",
+    "description": "Rodelas de cará em camadas com queijo derretido por cima, gratinado até formar crosta dourada. Prato único que agrada até quem torce o nariz para raiz.",
+    "category": "jantar",
+    "time": 50,
+    "difficulty": "Médio",
+    "diet": "Vegetariano",
+    "servings": 4,
+    "rating": 4.6,
+    "tags": [
+      "cará",
+      "gratinado",
+      "queijo",
+      "forno"
+    ],
+    "instructions": [
+      "Descasque o cará e corte em rodelas de 1cm.",
+      "Cozinhe em água com sal por 12 minutos; ele deve ficar firme, não desmanchar.",
+      "Escorra e arrume as rodelas em camadas num refratário untado com o azeite.",
+      "Regue com o leite, tempere com sal e noz-moscada e cubra com o queijo ralado.",
+      "Leve ao forno a 200°C por 20 minutos, até o queijo dourar e borbulhar.",
+      "Deixe descansar 5 minutos antes de servir, para as camadas firmarem."
+    ],
+    "tips": [
+      "Pré-Cozimento do Cará: Pré-cozinhar só até ficar firme é essencial: cará mole demais vira papa no forno.",
+      "Crosta Mais Dourada: Se quiser crosta mais escura, use o grill nos últimos 3 minutos."
+    ],
+    "structured_ingredients": [
+      {
+        "name": "Cará",
+        "unit": "g",
+        "display": "700g de Cará em rodelas de 1cm",
+        "category": "Hortifruti",
+        "quantity": 700
+      },
+      {
+        "name": "Queijo mussarela",
+        "unit": "g",
+        "display": "120g de Queijo mussarela ralado",
+        "category": "Laticínios",
+        "quantity": 120
+      },
+      {
+        "name": "Leite",
+        "unit": "ml",
+        "display": "100ml de Leite",
+        "category": "Laticínios",
+        "quantity": 100
+      },
+      {
+        "name": "Azeite de oliva",
+        "unit": "colher de sopa",
+        "display": "1 colher de sopa de Azeite de oliva",
+        "category": "Mercearia",
+        "quantity": 1
+      },
+      {
+        "name": "Sal",
+        "unit": "a gosto",
+        "display": "Sal e noz-moscada a gosto",
+        "category": "Mercearia",
+        "quantity": 1
+      }
+    ],
+    "_pexels": "33042510"
+  }
+]
